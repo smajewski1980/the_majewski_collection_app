@@ -557,7 +557,8 @@
       .btn-confirm-increment {
         display: none;
         max-width: 150px;
-        margin-inline: auto;
+        margin-inline: 0.5rem auto;
+        max-height: 40px;
       }
 
       .btn-load-last,
