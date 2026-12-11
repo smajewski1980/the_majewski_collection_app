@@ -1714,7 +1714,7 @@ test.describe("UPDATE ITEMS", () => {
       await needsRepairYesInput.check();
       await submitUpdateBtn.click();
 
-      await expect(sessionList).toHaveText(new RegExp(", Yes ,"));
+      await expect(sessionList).toHaveText(new RegExp(", Yes,"));
     });
 
     test("updates the item when an updated tape speed is submitted", async () => {

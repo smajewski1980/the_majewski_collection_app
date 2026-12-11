@@ -175,7 +175,8 @@ export async function updateUiSessionList() {
       if (i !== "tracks") {
         // format and add the non track item info
         if (i !== "title_id" && i !== "single_id") {
-          li.textContent += item[0][`${i}`] + " , ";
+          // li.textContent += item[0][`${i}`] + " , ";
+          li.innerHTML += `<span class='session-list-item-text-span'>${item[0][i]}, </span>`;
         }
         li.classList.add(item[1]);
         sessionList.append(li);
@@ -199,8 +200,11 @@ export async function updateUiSessionList() {
         }
       }
     }
-    // cut off the last delineator at the end of the li
-    li.textContent = li.textContent.slice(0, -2);
+    // cut off the last delineator at the end of the last li span
+    li.lastElementChild.textContent = li.lastElementChild.textContent.slice(
+      0,
+      -2,
+    );
   });
   sessionList.parentElement.style.display = "block";
 }
