@@ -315,16 +315,22 @@
       position: absolute;
       width: 1rem;
       height: 1rem;
-      font-size: 1rem;
+      font-family: var(--heading-font);
+      font-size: 1.75rem;
       top: 1.3rem;
-      right: 1.5rem;
-      outline: 1px solid var(--accent-purple);
+      right: 1.35rem;
+      outline: 1px solid var(--outline-purple);
       outline-offset: 3px;
       cursor: pointer;
-      border-radius: 50%;
+      border-radius: 50px;
       display: grid;
       place-content: center;
       line-height: 1;
+      padding: 0.85rem;
+      corner-shape: squircle;
+      box-shadow:
+        0px 1px 0px 2px hsl(from var(--outline-purple) h s calc(l - 20)),
+        0px 2px 10px 1px hsl(from var(--accent-purple) h s calc(l - 10) / 0.25);
     }
 
     &::before {
